@@ -5,3 +5,4 @@
 - 2025-06-15: add tests for the allowlist
 - 2025-06-16: update README with setup instructions
 - 2025-06-17: add whitelist merkle verification
+- 2025-06-17: document deployment steps
