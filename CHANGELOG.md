@@ -6,3 +6,4 @@
 - 2025-06-16: update README with setup instructions
 - 2025-06-17: add whitelist merkle verification
 - 2025-06-17: document deployment steps
+- 2025-06-17: add events for tracking
