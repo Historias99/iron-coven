@@ -8,3 +8,4 @@
 - 2025-06-17: document deployment steps
 - 2025-06-17: add events for tracking
 - 2025-06-20: document deployment steps
+- 2025-06-20: add CI workflow
