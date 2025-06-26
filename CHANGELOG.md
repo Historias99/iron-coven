@@ -11,3 +11,4 @@
 - 2025-06-20: add CI workflow
 - 2025-06-25: add whitelist merkle verification
 - 2025-06-26: add frontend skeleton
+- 2025-06-26: wire up wallet connect
